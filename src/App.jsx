@@ -105,7 +105,7 @@ function App() {
       <div>
         <header className="flex min-h-[70px] items-center justify-between border-b border-[#e8e9e5] sm:min-h-[88px] fixed top-0 z-10 w-full bg-[#fbfcf9] px-[15px] sm:px-[30px]">
           <img
-            src="src\assets\Logo.png"
+            src="C:\DhivyaJL\React\CreditSamadhaan\emi-calculator\src\assets\Logo.png"
             alt="Brand Logo"
             className="h-15 w-35"
           />
